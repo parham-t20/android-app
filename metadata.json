@@ -1,0 +1,6 @@
+{
+  "name": "TELEFLOW",
+  "description": "TELEFLOW — Professional Telegram MTProto account management, scheduled messaging, and inline keyboard automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
